@@ -8,6 +8,7 @@ updated too.
 | File | What it is | Source | Terms |
 | --- | --- | --- | --- |
 | `tafsir/bn-tafseer-ibn-e-kaseer.json.gz` | Tafsir Ibn Kathir in Bangla (Tafsir Publication Committee); several ayahs are often explained together. The source file has "(আরবি)" where the Arabic was | [QUL by Tarteel](https://qul.tarteel.ai/resources/tafsir) | QUL: licence not yet confirmed by QUL; file unchanged, source cited |
+| `tafsir/bn-tafsir-ahsanul-bayaan.json.gz` | Tafsir Ahsanul Bayaan in Bangla (Hafiz Salahuddin Yusuf): the ayah's translation, then notes | [QUL by Tarteel](https://qul.tarteel.ai/resources/tafsir) | QUL: licence not yet confirmed by QUL; file unchanged, source cited |
 | `tafsir/bengali_mokhtasar.json.gz` | Bangla translation of Al-Mukhtasar fi Tafsir al-Quran, one short tafsir per ayah (6236 ayahs) | [QuranEnc.com](https://quranenc.com/en/browse/bengali_mokhtasar) | QuranEnc (IslamHouse) terms: text unchanged, source cited |
 
 Formats: QUL files are gzip of QUL's JSON as downloaded
